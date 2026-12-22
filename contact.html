@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Contact et devis gratuit · Rolland Couverture</title>
+<meta name="description" content="Demandez un devis gratuit à Rolland Couverture, couvreur dans le Morbihan. Par téléphone au 06 03 93 85 66 ou par message.">
+<meta name="theme-color" content="#0c1218">
+<link rel="icon" href="photos/logo-rond.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,700..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header class="tete"><a class="marque" href="index.html"><img src="photos/logo-rond.webp" alt="" width="44" height="44"><span>Rolland<em>Couverture</em></span></a>
+<nav aria-label="Menu"><a href="demoussage.html">Démoussage</a><a href="ardoises-fuites.html">Ardoises et fuites</a><a href="velux-ramonage.html">Velux et ramonage</a><a href="contact.html" aria-current="page">Contact</a></nav>
+<a class="btn petit" href="tel:+33603938566">06 03 93 85 66</a></header>
+<main>
+<section class="contact">
+<div class="contact-tete"><p class="sur">Devis gratuit</p><h1>Parlez-nous de votre toit.</h1>
+<p>Le plus simple : appelez. Sinon laissez un message, on vous rappelle.</p>
+<a class="gros-tel" href="tel:+33603938566">06 03 93 85 66</a></div>
+<form id="form" class="formulaire">
+<label>Votre nom<input name="nom" required autocomplete="name"></label>
+<label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label>
+<label>Commune<input name="ville" placeholder="Vannes, Lorient, Auray…"></label>
+<label>Les travaux<select name="objet"><option>Démoussage / hydrofuge</option><option>Ardoises / fuite</option><option>Velux</option><option>Ramonage</option><option>Autre</option></select></label>
+<label class="plein">Quelques mots<textarea name="msg" rows="5" placeholder="Type de toit, ce que vous avez remarqué, depuis quand…"></textarea></label>
+<button class="btn" type="submit">Envoyer ma demande</button>
+<p id="merci" class="merci" hidden>Aperçu : sur le vrai site, votre demande arrive directement chez Rolland Couverture.</p>
+</form>
+<aside class="infos"><h2>Rolland Couverture</h2><p>Couvreur<br>Morbihan (56)</p>
+<p><strong>Téléphone</strong><br><a href="tel:+33603938566">06 03 93 85 66</a></p>
+<p><strong>E-mail</strong><br><a href="mailto:pr.couverture56@gmail.com">pr.couverture56@gmail.com</a></p>
+<p><strong>Pour qui</strong><br>Particuliers et professionnels</p>
+<p><strong>Zone</strong><br>Vannes, Lorient, Auray, Lanester, Hennebont, Ploërmel, Pontivy, Locminé, Questembert, Carnac, Quiberon, Sarzeau et tout le Morbihan.</p></aside>
+</section>
+<section class="bande"><figure class="ph large"><img src="photos/chaumiere-1400.webp" srcset="photos/chaumiere-720.webp 720w, photos/chaumiere-1400.webp 1400w" sizes="(max-width:800px) 100vw, 50vw" alt="Maison bretonne en pierre au toit d’ardoise" loading="lazy"><span class="ex">Photo d’exemple</span></figure></section>
+<script>document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('merci').hidden=false;});</script>
+</main>
+<div class="ecailles" aria-hidden="true"><span></span></div>
+<footer class="pied"><div><img class="logo-pied" src="photos/logo-large.webp" alt="Rolland Couverture" width="240" height="89"></div>
+<div><strong>Rolland Couverture</strong><br>Couvreur dans le Morbihan (56)<br>Particuliers et professionnels<br><a href="tel:+33603938566">06 03 93 85 66</a><br><a href="mailto:pr.couverture56@gmail.com">pr.couverture56@gmail.com</a></div>
+<div><a href="demoussage.html">Démoussage et hydrofuge</a><br><a href="ardoises-fuites.html">Ardoises et fuites</a><br><a href="velux-ramonage.html">Velux et ramonage</a><br><a href="contact.html">Devis gratuit</a></div>
+<p class="apercu">Aperçu de site : les photos marquées « Photo d’exemple » seront remplacées par vos chantiers.</p></footer>
+<a class="appel-flottant" href="tel:+33603938566" aria-label="Appeler Rolland Couverture">Appeler</a>
+</body>
+</html>
